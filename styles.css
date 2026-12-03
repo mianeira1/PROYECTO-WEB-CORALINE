@@ -1,0 +1,1663 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Quicksand:wght@300..700&display=swap');
+
+ 
+ body {
+    background-image: url(IMAGENES/thepinkpalace.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    min-height: 100vh;
+    
+ }
+
+ ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-size: 20px;
+    margin-top: 30px;
+
+    
+    }
+
+
+nav ul {
+    list-style: none;
+    padding: 0;
+       
+}
+    
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-family: 'Petit Formal Script', cursive;
+        width: 200px;
+         
+}
+
+
+
+.boton-menu {
+    color: white;
+    text-decoration: none;
+}
+
+.boton-menu:hover {
+    color: #faff43;
+    text-decoration: underline;
+}
+
+
+.boton-menu.activo {
+    color: #faff43;
+}
+
+ .inicio {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: rgb(255, 255, 255);
+    font-family: "quicksand", sans-serif;
+    
+}
+
+
+.decoracion {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    
+    
+}
+
+.objeto {
+    position: absolute;
+    width: 70px;
+    animation: flotar 5s ease-in-out infinite;
+}
+
+.logo {
+    position: absolute;
+    top: 30%;
+    left: 35%;
+    width: 450px;
+    
+}
+
+.llave {
+    position: absolute;
+    top: 63%;
+    left: 60%;
+    width: 70px;
+    animation: flotar1 5s ease-in-out infinite;
+}
+
+.objeto1 {
+    position: absolute;
+    top: 45%;
+    right: 64%;
+    width: 70px;
+    animation: flotar2 7s ease-in-out infinite;
+}
+
+.cartel {
+    position: absolute;
+    top: 25%;
+    right: 45%;
+    width: 150px;
+    animation: flotar3 6s ease-in-out infinite;
+}
+
+.torta {
+    position: absolute;
+    top: 40%;
+    left: 62%;
+    width: 85px;
+    animation: flotar4 7s ease-in-out infinite;
+}
+
+.carta {
+    position: absolute;
+    top: 69%;
+    right: 56%;
+    width: 100px;
+    animation: flotar5 5s ease-in-out infinite;
+}
+
+
+
+.estrella {
+    position: absolute;
+    width: 50px;
+    animation: flotar 6s ease-in-out infinite;
+}
+
+.estrella1 {
+    top: 15%;
+    right: 93%;
+    width: 70px;
+    animation-delay: 0s;
+    animation: flotar6 5s ease-in-out infinite;
+}
+
+.estrella2 {
+    top: 10%;
+    right: 89%;
+    width: 50px;
+    animation-delay: 0s;
+    animation: flotar7 5s ease-in-out infinite;
+}
+
+.estrella3 {
+    top: 30%;
+    right: 94%;
+    width: 30px;
+    animation-delay: 0s;
+    animation: flotar11 7s ease-in-out infinite;
+}
+
+.estrella4 {
+    top: 105%;
+    left: 80%;
+    width: 60px;
+    animation-delay: 0s;
+    animation: flotar8 5s ease-in-out infinite;
+}
+
+.estrella5 {
+    top: 50%;
+    left: 92%;
+    width: 40px;
+    animation-delay: 0s;
+    animation: flotar10 6s ease-in-out infinite;
+}
+
+.estrella6 {
+    top: 55%;
+    left: 95%;
+    width: 55px;
+    animation-delay: 0s;
+    animation: flotar9 5s ease-in-out infinite;
+}
+
+.estrella7 {
+    top: 97%;
+    right: 90%;
+    width: 30px;
+    animation-delay: 0s;
+    animation: flotar12 6s ease-in-out infinite;
+}
+
+@keyframes flotar1 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(25px, -35px) rotate(12deg);
+    }
+}
+
+@keyframes flotar2 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(-35px, 20px) rotate(-15deg);
+    }
+}
+
+@keyframes flotar3 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(15px, 40px) rotate(8deg);
+    }
+}
+
+@keyframes flotar4 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(25px, -35px) rotate(12deg);
+    }
+}
+
+@keyframes flotar5 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(-25px, 20px) rotate(-15deg);
+    }
+}
+
+@keyframes flotar6 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(15px, 40px) rotate(8deg);
+    }
+}
+
+@keyframes flotar7 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(25px, -35px) rotate(12deg);
+    }
+}
+
+@keyframes flotar8 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(-35px, 20px) rotate(-15deg);
+    }
+}
+
+@keyframes flotar9 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(15px, 40px) rotate(8deg);
+    }
+}
+
+
+@keyframes flotar10 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(-35px, 20px) rotate(-15deg);
+    }
+}
+
+@keyframes flotar11 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(15px, 40px) rotate(8deg);
+    }
+}
+
+@keyframes flotar12 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(15px, 40px) rotate(8deg);
+    }
+}
+
+.pagina-pelicula {
+    background-image: url(IMAGENES/thepinkpalace.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: rgb(252, 251, 251);
+    min-height: 650px;
+    
+
+}
+
+
+
+
+.logo-pelicula {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+}
+
+.logo-pelicula img {
+    width: 220px;
+    height: auto;
+    
+}
+
+
+
+.contenido-pelicula {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 40px;
+    transform: translateY(50px);
+}
+
+
+
+
+.contenido-pelicula h2 {
+    font-size: 30px;
+    margin: 0 0 15px 0;
+    text-align: center;
+    color: #faff43;
+    font-family: 'Petit Formal Script', cursive;
+}
+
+.contenido-pelicula p1 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p2 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p3 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p4 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p5 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p6 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p7 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p8 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p9 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p10 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenido-pelicula p11 {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+iframe {
+    width: 80%;
+    height: 400px;
+    display: block;
+    margin: 20px auto;
+    border: none;
+}
+
+.contenedor-pelicula {
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 25px;
+    padding: 45px 60px;
+    max-width: 900px;
+    box-sizing: border-box;
+}
+
+.contenedor-pelicula h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.contenedor-pelicula p {
+    font-size: 19px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+
+.ir-inicio {
+    margin-top: 30px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.ir-inicio:hover {
+    color: #7032db;
+    text-decoration: underline;
+}
+
+
+.pagina-personajes {
+    background-image: url(IMAGENES/thepinkpalace.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: white;
+    min-height: 650px;
+    font-family: 'CMU-Serif-Upright-Italic-UprightItalic', serif;
+
+}
+
+.logo-personajes {
+    position: absolute;
+    top: 84px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+}
+
+.logo-personajes img {
+    width: 220px;
+    height: auto;
+}
+
+
+
+.contenido-personajes {
+     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 40px;
+    transform: translateY(50px);
+}
+
+
+
+
+.contenido-personajes h2 {
+    font-size: 35px;
+    margin: 0 0 15px 0;
+    text-align: center;
+    font-family: 'Petit Formal Script', cursive;
+    color:#7032db
+}
+
+.contenido-personajes p {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.contenedor-personajes {
+     background: rgba(0, 0, 0, 0.55);
+    border-radius: 25px;
+    padding: 45px 60px;
+    width: 90% !important;
+    max-width: 1200px !important;
+    box-sizing: border-box;
+}
+
+.CoralineJones {
+    width: 450px;
+    border-radius: 20px;
+}
+
+.carrusel-personajes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    width: 80%;
+    margin: 50px auto;
+}
+
+.personaje-imagen {
+    text-align: center;
+}
+
+.personaje-imagen img {
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+.personaje-imagen h2 {
+    color: white;
+    font-size: 30px;
+}
+
+.personaje-descripcion {
+    color: white;
+    font-size: 20px;
+}
+
+
+
+.nombre-navegacion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.nombre-navegacion h2 {
+    width: 350px;
+    margin: 0;
+    text-align: center;
+}
+
+.nombre-navegacion button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 0;
+    width: 35px;
+    flex-shrink: 0;
+}
+
+.nombre-navegacion button:hover {
+    color: #7032db;
+}
+
+
+.ir-inicio {
+    margin-top: 30px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.ir-inicio:hover {
+    color: #faff43;
+    text-decoration: underline;
+}
+
+.pagina-sobrecoraline {
+    background-image: url(IMAGENES/thepinkpalace.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: white;
+    min-height: 650px;
+    
+
+}
+
+.logo-SobreCoraline {
+    position: absolute;
+    top: 85px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+}
+
+.logo-SobreCoraline img {
+    width: 220px;
+    height: auto;
+}
+
+
+.contenido-sobrecoraline {
+    width: 100%;
+    text-align: center;
+}
+
+.contenido-sobrecoraline h2 {
+    font-size: 33px;
+    margin: 0 0 15px 0;
+    text-align: center;
+    font-family: 'Petit Formal Script', cursive;
+    color:#faff43
+}
+.contenedor-sobrecoraline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 30px;
+    row-gap: 80px;
+
+
+    width: 90%;
+    max-width: 1000px;
+    margin: 120px auto 0;
+}
+
+.contenedor-sobrecoraline h2 {
+    grid-column: 1 / -1;
+    margin-top: 40px;
+}
+
+.cuadro-sobre {
+    position: relative;
+    height: 350px;
+    padding: 20px;
+    box-sizing: border-box;
+
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 25px;
+
+    overflow: hidden;
+}
+
+.cuadro-sobre img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+
+    transition: filter 0.3s ease;
+}
+
+.cuadro-sobre:hover img {
+    filter: brightness(20%);
+}
+
+.texto-hover-sobre {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    line-height: 1.5;
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.cuadro-sobre:hover .texto-hover-sobre {
+    opacity: 1;
+}
+
+.ultimo-cuadro {
+    grid-column: 2;
+    width: 100%;
+}
+
+
+
+.ir-inicio {
+    margin-top: 30px;
+    color: #ffffff;
+    text-decoration: none;
+
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.ir-inicio:hover {
+    color: #faff43;
+    text-decoration: underline;
+}
+
+
+.pagina-detrasdeescena {
+    background-image: url(IMAGENES/thepinkpalace.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: white;
+    min-height: 650px;
+    font-family: 'CMU-Serif-Upright-Italic-UprightItalic', serif;
+
+}
+
+.logo-detrasdeescena {
+    position: absolute;
+    top: 95px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+}
+
+.logo-detrasdeescena img {
+    width: 220px;
+    height: auto;
+}
+
+
+
+.contenido-detrasdeescena {
+     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 40px;
+    transform: translateY(50px);
+}
+
+
+
+
+.contenido-detrasdeescena h2 {
+    font-size: 33px;
+    margin: 0 0 15px 0;
+    text-align: center;
+    margin-top: 60px;
+    font-family: 'Petit Formal Script', cursive;
+    color:#7032db
+}
+
+.contenido-detrasdeescena p {
+    max-width: 700px;
+    line-height: 1.6;
+    text-align: left;
+    font-family: 'quicksand', serif;
+    
+}
+
+.contenedor-detrasdeescena h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.contenedor-detrasdeescena p {
+    font-size: 19px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.contenedor-detrasdeescena {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 35px;
+    row-gap: 100px;
+
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contenedor-detrasdeescena h2 {
+    grid-column: 1 / -1;
+}
+
+
+.cuadro-detras {
+    position: relative;
+    height: 450px;
+    padding: 25px;
+    box-sizing: border-box;
+
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 25px;
+
+    overflow: hidden;
+}
+
+
+.cuadro-detras img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+
+    transition: filter 0.3s ease;
+}
+
+.cuadro-detras:hover img {
+    filter: brightness(20%);
+}
+
+
+.texto-hover {
+    position: absolute;
+
+    top: 25px;
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+    box-sizing: border-box;
+
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.5;
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.cuadro-detras:hover .texto-hover {
+    opacity: 1;
+}
+    
+.texto-hover {
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+    
+}
+
+.ir-inicio {
+    margin-top: 30px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.ir-inicio:hover {
+    color: #faff43;
+    text-decoration: underline;
+}
+
+
+
+
+.pagina-galeria {
+    background-image: url(IMAGENES/thepinkpalace.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: white;
+    min-height: 650px;
+    font-family: 'CMU-Serif-Upright-Italic-UprightItalic', serif;
+
+}
+
+.logo-galeria {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+}
+
+.logo-galeria img {
+    width: 220px;
+    height: auto;
+}
+
+
+
+.contenido-galeria {
+     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 40px;
+    transform: translateY(50px);
+}
+
+
+.contenido-galeria h2 {
+    font-size: 35px;
+    margin: 0 0 15px 0;
+    text-align: center;
+    color: #faff43;
+    font-family: 'Petit Formal Script', cursive;
+}
+
+
+
+.contenedor-texto {
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 25px;
+    padding: 45px 60px;
+    max-width: 900px;
+    box-sizing: border-box;
+}
+
+.contenido-galeria {
+    width: 100%;
+}
+
+.contenedor-galeria {
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 25px;
+    padding: 45px 60px;
+    box-sizing: border-box;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.contenedor-galeria h2 {
+    grid-column: 1 / -1;
+}
+
+.contenedor-galeria img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+
+.gallery-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.gallery-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+
+
+    
+.ir-inicio {
+    margin-top: 30px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-family: 'quicksand', serif;
+    font-weight: bold;
+}
+
+.ir-inicio:hover {
+    color: #faff43;
+    text-decoration: underline;
+}
+
+
+.contenedor-detrasdeescena {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contenedor-detrasdeescena h2 {
+    grid-column: 1 / -1;
+}
+
+.contenedor-detrasdeescena img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+.pagina-contacto {
+    background-image: url(IMAGENES/thepinkpalace.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: rgb(252, 251, 251);
+    min-height: 650px;
+    
+
+}
+
+
+.logo-contacto {
+    position: absolute;
+    top: 145px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+}
+
+.logo-contacto img {
+    width: 220px;
+    height: auto;
+    
+}
+
+.contenido-contacto {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 40px;
+}
+
+.contenedor-contacto {
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 25px;
+    padding: 45px 60px;
+    width: 100%;
+    max-width: 900px;
+    box-sizing: border-box;
+}
+
+.contenedor-contacto h2 {
+    font-size: 36px;
+    margin: 0 0 25px 0;
+    text-align: center;
+    color:#7032db;
+    font-family: 'Petit Formal Script', cursive;
+}
+
+.contenedor-contacto p {
+    max-width: 700px;
+    font-size: 19px;
+    line-height: 1.8;
+    text-align: left;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.links-contacto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.links-contacto a {
+    color: #f7f7f7;
+    text-decoration: none;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+}
+
+.links-contacto a:hover {
+    background: rgba(112, 50, 219, 0.35);
+    border-color: #7032db;
+    color:#7032db;
+}
+
+.ir-inicio {
+    margin-top: 30px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.ir-inicio:hover {
+    color: #7032db;
+    text-decoration: underline;
+}
+
+
+
+footer {
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-family: "quicksand", sans-serif
+}
+
+footer h3 {
+    margin-bottom: 10px;
+    font-family: "quicksand", sans-serif
+}
+
+footer p {
+    margin: 5px;
+    font-family: "quicksand", sans-serif
+}
+
+
+.navbar {
+    position: relative;
+    z-index: 100;
+}
+
+.navbar a {
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* ADAPTACIÓN BÁSICA PARA CELULARES */
+@media (max-width: 768px) {
+    body {
+        position: relative;
+        width: 100%;
+        min-height: 100dvh;
+        overflow-x: hidden;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: inherit;
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        z-index: -1;
+        pointer-events: none;
+    }
+
+    .contenido-personajes,
+    .contenedor-personajes,
+    .carrusel-personajes,
+    .contenido-galeria {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
+
+/* MENÚ PARA CELULARES */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+        position: fixed;
+        top: 15px;
+        right: 15px;
+        z-index: 100;
+        background: rgba(15, 15, 25, 0.85);
+        border: none;
+        border-radius: 10px;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+        padding: 6px 12px;
+    }
+
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        gap: 14px;
+    }
+
+    .navbar ul.active {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        position: fixed;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        max-width: 100%;
+        transform: none;
+        z-index: 99;
+        background: rgba(15, 15, 25, 0.96);
+        padding: 20px 20px 20px 28px;
+        border-radius: 0;
+        box-sizing: border-box;
+    }
+
+    .navbar ul.active li {
+        width: 100%;
+        text-align: left;
+    }
+
+    .navbar ul.active a {
+        display: inline-block;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .inicio {
+        min-height: 100vh;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .inicio h2 {
+        font-size: 16px;
+        text-align: center;
+        width: 85%;
+        margin: 0 auto;
+        line-height: 1.5;
+    }
+
+    .decoracion {
+        height: 100%;
+    }
+
+    .logo {
+        width: 75%;
+        max-width: 350px;
+        left: 12.5%;
+        top: 32%;
+    }
+
+    .objeto {
+        width: 45px;
+    }
+
+    .llave {
+        width: 45px;
+    }
+
+    .objeto1 {
+        width: 45px;
+    }
+
+    .cartel {
+        width: 95px;
+    }
+
+    .torta {
+        width: 55px;
+    }
+
+    .carta {
+        width: 65px;
+    }
+
+    .estrella {
+        max-width: 40px;
+    }
+}
+
+/* PERSONAJES EN CELULARES */
+@media (max-width: 768px) {
+    .contenido-personajes {
+        min-height: auto;
+        padding: 180px 12px 30px;
+        transform: none;
+    }
+
+    .contenedor-personajes {
+        width: 100% !important;
+        padding: 20px 14px;
+    }
+
+    .carrusel-personajes {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        margin: 20px auto;
+    }
+
+    .personaje-imagen img {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        max-height: 350px;
+    }
+
+    .nombre-navegacion {
+        gap: 5px;
+    }
+
+    .nombre-navegacion h2 {
+        width: auto;
+        flex: 1;
+        font-size: 21px;
+    }
+
+    .nombre-navegacion button {
+        font-size: 24px;
+        width: 30px;
+    }
+
+    .personaje-descripcion {
+        font-size: 16px;
+    }
+
+    .contenido-personajes p {
+        font-size: 16px;
+    }
+
+    .logo-personajes img {
+        width: 160px;
+    }
+
+    .ir-inicio {
+        font-size: 18px;
+    }
+}
+
+/* SOBRE CORALINE EN CELULARES */
+@media (max-width: 768px) {
+    .logo-SobreCoraline img {
+        width: 160px;
+    }
+
+    .contenedor-sobrecoraline {
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 25px;
+        margin: 180px auto 0;
+    }
+
+    .contenedor-sobrecoraline h2 {
+        font-size: 27px;
+        margin-top: 20px;
+    }
+
+    .cuadro-sobre {
+        height: auto;
+        min-height: 280px;
+        padding: 12px;
+    }
+
+    .cuadro-sobre img {
+        height: 250px;
+        display: block;
+    }
+
+    .texto-hover-sobre {
+        position: static;
+        opacity: 1;
+        padding: 12px 5px;
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .cuadro-sobre:hover img {
+        filter: none;
+    }
+
+    .ultimo-cuadro {
+        grid-column: auto;
+    }
+
+    .ir-inicio {
+        font-size: 18px;
+        display: inline-block;
+        margin: 20px 0;
+    }
+}
+
+/* DETRÁS DE ESCENA EN CELULARES */
+@media (max-width: 768px) {
+    .logo-detrasdeescena img {
+        width: 160px;
+    }
+
+    .contenido-detrasdeescena {
+        min-height: auto;
+        padding: 180px 12px 30px;
+        transform: none;
+    }
+
+    .contenedor-detrasdeescena {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 25px;
+        margin: 0 auto;
+    }
+
+    .contenedor-detrasdeescena h2 {
+        font-size: 27px;
+        margin-bottom: 10px;
+    }
+
+    .cuadro-detras {
+        height: auto;
+        min-height: 280px;
+        padding: 12px;
+    }
+
+    .cuadro-detras img {
+        height: 250px;
+        display: block;
+    }
+
+    .texto-hover {
+        position: static;
+        opacity: 1;
+        padding: 15px 5px;
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .cuadro-detras:hover img {
+        filter: none;
+    }
+
+    .ir-inicio {
+        font-size: 18px;
+        margin: 20px 0;
+    }
+}
+
+/* GALERÍA EN CELULARES */
+@media (max-width: 768px) {
+    .logo-galeria img {
+        width: 160px;
+    }
+
+    .contenido-galeria {
+        min-height: auto;
+        padding: 180px 12px 30px;
+        transform: none;
+    }
+
+    .contenedor-galeria {
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+        padding: 20px 12px;
+        gap: 12px;
+    }
+
+    .contenedor-galeria h2 {
+        font-size: 27px;
+        margin-bottom: 10px;
+    }
+
+    .contenedor-galeria img {
+        height: 150px;
+        border-radius: 12px;
+    }
+
+    .gallery-video {
+        grid-column: 1 / -1;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+    }
+
+    .gallery-video video {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .ir-inicio {
+        font-size: 18px;
+        margin: 20px 0;
+    }
+}
+
+/* LOGOS Y CONTACTO EN CELULARES */
+@media (max-width: 768px) {
+    .logo-pelicula,
+    .logo-personajes,
+    .logo-SobreCoraline,
+    .logo-detrasdeescena,
+    .logo-galeria,
+    .logo-contacto {
+        position: static;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 70px;
+        margin-bottom: 12px;
+        z-index: 1;
+    }
+
+    .logo-contacto img {
+        width: 160px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .contenido-contacto {
+        padding: 24px 16px;
+    }
+
+    .contenedor-contacto {
+        padding: 30px 22px;
+        border-radius: 20px;
+        max-width: 100%;
+    }
+
+    .contenedor-contacto h2 {
+        font-size: 30px;
+    }
+
+    .contenedor-contacto p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .links-contacto {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .links-contacto a {
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .ir-inicio {
+        font-size: 20px;
+    }
+}
